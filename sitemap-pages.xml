@@ -101,11 +101,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://mapo-shirts-insider.xyz/posts/review-002.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://mapo-shirts-insider.xyz/posts.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
